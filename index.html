@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>FHE2027 爱尔兰合作汇报 — 致陈老师</title>
+<style>
+  :root {
+    --primary: #1a5632;
+    --primary-light: #2d7a4f;
+    --accent: #c9a961;
+    --bg: #f7f8f5;
+    --card-bg: #ffffff;
+    --text: #2c2c2c;
+    --text-light: #666;
+    --border: #e0e0e0;
+    --radius: 12px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    padding: 0;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  /* ===== Header ===== */
+  .header {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    color: #fff;
+    padding: 40px 24px 32px;
+    text-align: center;
+  }
+  .header .badge {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 2px;
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.3);
+    padding: 4px 14px;
+    border-radius: 20px;
+    margin-bottom: 14px;
+  }
+  .header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    line-height: 1.4;
+  }
+  .header .subtitle {
+    font-size: 14px;
+    opacity: 0.85;
+  }
+
+  /* ===== Container ===== */
+  .container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 24px 20px 60px;
+  }
+
+  /* ===== Greeting ===== */
+  .greeting {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 20px 22px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+  .greeting p {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+  .greeting p:last-child { margin-bottom: 0; }
+
+  .questions-box {
+    background: #fff8e7;
+    border-left: 4px solid var(--accent);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-top: 14px;
+  }
+  .questions-box .label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #b8860b;
+    margin-bottom: 8px;
+  }
+  .questions-box ol {
+    padding-left: 20px;
+    font-size: 14px;
+  }
+  .questions-box ol li {
+    margin-bottom: 6px;
+    line-height: 1.6;
+  }
+
+  /* ===== Section ===== */
+  .section {
+    margin-bottom: 28px;
+  }
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .section-number {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
+    background: var(--primary);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+  }
+  .section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--primary);
+  }
+
+  .card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    padding: 22px 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+
+  .card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--bg);
+  }
+
+  .card p {
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: var(--text);
+  }
+
+  /* ===== Reference List ===== */
+  .ref-list {
+    list-style: none;
+    counter-reset: ref;
+  }
+  .ref-item {
+    counter-increment: ref;
+    position: relative;
+    padding: 14px 14px 14px 48px;
+    margin-bottom: 12px;
+    background: #f9faf7;
+    border-radius: 10px;
+    border: 1px solid #eef0ec;
+    transition: border-color 0.2s;
+  }
+  .ref-item:last-child { margin-bottom: 0; }
+  .ref-item:hover {
+    border-color: var(--primary-light);
+  }
+  .ref-item::before {
+    content: counter(ref);
+    position: absolute;
+    left: 14px;
+    top: 14px;
+    width: 24px;
+    height: 24px;
+    background: var(--primary-light);
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .ref-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 4px;
+    line-height: 1.5;
+  }
+  .ref-journal {
+    font-size: 13px;
+    color: var(--text-light);
+    font-style: italic;
+    margin-bottom: 6px;
+  }
+  .ref-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    color: var(--primary-light);
+    text-decoration: none;
+    word-break: break-all;
+    border-bottom: 1px dashed var(--primary-light);
+    padding-bottom: 1px;
+  }
+  .ref-link:active {
+    color: var(--primary);
+  }
+
+  /* ===== Topic Cards ===== */
+  .topic-card {
+    background: #f9faf7;
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin-bottom: 12px;
+    border-left: 4px solid var(--accent);
+  }
+  .topic-card:last-child { margin-bottom: 0; }
+  .topic-card .topic-tag {
+    display: inline-block;
+    font-size: 12px;
+    color: var(--primary);
+    background: rgba(26,86,50,0.08);
+    padding: 2px 10px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  .topic-card .topic-speaker {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .topic-card .topic-direction {
+    font-size: 14px;
+    color: var(--text);
+  }
+  .topic-card .topic-direction-en {
+    font-size: 13px;
+    color: var(--text-light);
+    margin-top: 2px;
+    font-style: italic;
+  }
+
+  /* ===== Pending Question ===== */
+  .pending-box {
+    background: #fdf6ec;
+    border: 1px solid #f0d99c;
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin-top: 4px;
+  }
+  .pending-box .pending-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: #b8860b;
+    margin-bottom: 6px;
+  }
+  .pending-box .pending-text {
+    font-size: 14px;
+    color: var(--text);
+    line-height: 1.7;
+  }
+
+  /* ===== Forum Label ===== */
+  .forum-label {
+    display: inline-block;
+    background: var(--primary);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 6px 16px;
+    border-radius: 6px;
+    margin-bottom: 14px;
+  }
+
+  /* ===== Footer ===== */
+  .footer {
+    text-align: center;
+    padding: 30px 20px 10px;
+    font-size: 12px;
+    color: var(--text-light);
+    border-top: 1px solid var(--border);
+    margin-top: 20px;
+  }
+  .footer .footer-date {
+    margin-bottom: 4px;
+  }
+
+  /* ===== Note Block ===== */
+  .note-block {
+    font-size: 13px;
+    color: var(--text-light);
+    background: #f5f5f0;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-top: 10px;
+    line-height: 1.6;
+  }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <div class="badge">FHE2027 · 爱尔兰合作</div>
+  <h1>Teagasc 及爱尔兰企业<br>参与 FHE2027 专题论坛汇报</h1>
+  <div class="subtitle">致陈老师 · 2026年7月14日</div>
+</div>
+
+<div class="container">
+
+  <!-- Greeting & Overview Questions -->
+  <div class="greeting">
+    <p>陈老师，您好！</p>
+    <p>经过与爱尔兰食品发展局 Teagasc 及 Kinisla、Tirlan 两家企业的沟通，现就 FHE2027 相关合作事宜向您汇报，以下为两个待回复问题：</p>
+    <div class="questions-box">
+      <div class="label">📌 待陈老师意见回复</div>
+      <ol>
+        <li>爱尔兰食品发展局 Teagasc 是否有资格以独立研究机构的身份参与 FHE2027 的特医食品专题论坛和适老食品专题论坛？</li>
+        <li>FHE2027【适老专题论坛 爱尔兰专场】和 FHE2027【大会特医专题 参与演讲】议题，您看是否可以？</li>
+      </ol>
+    </div>
+  </div>
+
+  <!-- ===== Part 1: Teagasc ===== -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-number">一</div>
+      <div class="section-title">爱尔兰食品发展局 Teagasc 研究背景</div>
+    </div>
+
+    <div class="card">
+      <h3>Teagasc 简介</h3>
+      <p>Teagasc 专注于食品蛋白及相关配料研究，在胃肠道体外（<em>in vitro</em>）和体内（<em>in vivo</em>）消化机制领域拥有深厚专业知识。</p>
+      <p>在完整蛋白和水解蛋白的研究与应用方面积累了丰富经验，尤其是在<strong>婴幼儿配方食品</strong>、<strong>老年营养食品</strong>等营养健康产品开发领域具有扎实的科研和产业化基础。</p>
+    </div>
+
+    <div class="card">
+      <h3>参考文章（共4篇）</h3>
+      <ul class="ref-list">
+
+        <li class="ref-item">
+          <div class="ref-title">INFOGEST static in vitro simulation of gastrointestinal food digestion<br>静态体外模拟胃肠道食物消化方法</div>
+          <div class="ref-journal">Brodkorb, A., Egger, L., Alminger, M., et al. (2019). Nature Protocols, 14(4), 991–1014.</div>
+          <a class="ref-link" href="https://doi.org/10.1038/s41596-018-0119-1" target="_blank" rel="noopener">🔗 https://doi.org/10.1038/s41596-018-0119-1</a>
+        </li>
+
+        <li class="ref-item">
+          <div class="ref-title">The effect of pre-treatment of protein ingredients for infant formula on their in vitro gastro-intestinal behaviour<br>婴幼儿配方奶粉中蛋白质配料预处理对其体外胃肠道行为的影响</div>
+          <div class="ref-journal">Corrigan, B., &amp; Brodkorb, A. (2020). International Dairy Journal, 110, 104810.</div>
+          <a class="ref-link" href="https://doi.org/10.1016/j.idairyj.2020.104810" target="_blank" rel="noopener">🔗 https://doi.org/10.1016/j.idairyj.2020.104810</a>
+        </li>
+
+        <li class="ref-item">
+          <div class="ref-title">Textural aspects and digestibility of a high-protein dessert using INFOGEST's adult and older adult static in vitro digestion models<br>高蛋白甜品的质构特性及可消化性——基于INFOGEST成人和老年人静态体外消化模型的研究</div>
+          <div class="ref-journal">Gwala, S., Tang, Q., Hogan, S. A., Giblin, L., &amp; Brodkorb, A. (2025). Food Research International, 214.</div>
+          <a class="ref-link" href="https://doi.org/10.1016/j.foodres.2025.116552" target="_blank" rel="noopener">🔗 https://doi.org/10.1016/j.foodres.2025.116552</a>
+        </li>
+
+        <li class="ref-item">
+          <div class="ref-title">Static in vitro digestion model adapted to the general older adult population: an INFOGEST international consensus<br>适用于一般老年人群的静态体外消化模型：INFOGEST国际共识</div>
+          <div class="ref-journal">Menard, O., Lesmes, U., Shani-Levi, C. S., et al. (2023). Food &amp; Function, 14, 4569–4582.</div>
+          <a class="ref-link" href="https://doi.org/10.1039/D3FO00535F" target="_blank" rel="noopener">🔗 https://doi.org/10.1039/D3FO00535F</a>
+        </li>
+
+      </ul>
+
+      <div class="pending-box">
+        <div class="pending-label">📌 待陈老师意见</div>
+        <div class="pending-text">根据上述 Teagasc 的研究方向，<strong>Teagasc 是否有资格以独立研究机构的身份参与 FHE2027 的特医食品专题论坛和适老食品专题论坛？</strong>此处指的是大会专题论坛，并非爱尔兰自己办的专场。</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Part 2: Forum Topics ===== -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-number">二</div>
+      <div class="section-title">爱尔兰适老论坛专场 &amp; 大会特医专题演讲议题</div>
+    </div>
+
+    <!-- 适老专场 -->
+    <div class="card">
+      <div class="forum-label">FHE2027 适老专题论坛 · 爱尔兰专场</div>
+
+      <div class="topic-card">
+        <div class="topic-tag">演讲 1</div>
+        <div class="topic-speaker">爱尔兰 Tirlan 天琅公司</div>
+        <div class="topic-direction">蛋白质质量之外：对健康老龄化营养的再思考</div>
+        <div class="topic-direction-en">Beyond Protein Quality: Rethinking Nutrition for Healthy Ageing</div>
+      </div>
+
+      <div class="topic-card">
+        <div class="topic-tag">演讲 2</div>
+        <div class="topic-speaker">Kinisla 公司</div>
+        <div class="topic-direction">中老年人群中牛奶蛋白的缓释吸收与利用与乳清蛋白的区别</div>
+      </div>
+    </div>
+
+    <!-- 特医专题 -->
+    <div class="card">
+      <div class="forum-label">FHE2027 大会特医专题 · 参与演讲</div>
+
+      <div class="topic-card">
+        <div class="topic-tag">演讲 1</div>
+        <div class="topic-speaker">爱尔兰 Kinisla 公司</div>
+        <div class="topic-direction">水解酪蛋白在特医里的应用</div>
+      </div>
+    </div>
+
+    <div class="pending-box">
+      <div class="pending-label">📌 待陈老师意见</div>
+      <div class="pending-text">以上 FHE2027【适老专题论坛 爱尔兰专场】及【大会特医专题 参与演讲】的议题安排，<strong>您看是否可以？</strong></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <div class="footer-date">2026年7月14日</div>
+    <div>FHE2027 爱尔兰合作汇报材料</div>
+  </div>
+
+</div>
+
+</body>
+</html>
